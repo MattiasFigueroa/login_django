@@ -1,0 +1,101 @@
+  /* styles.css */
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+body, html {
+  height: 100%;
+  margin: 0;
+  background: gray;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 15px 25px;
+  background: gray;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar personalizado */
+.navbar {
+  background-color: black !important; 
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 12px rgba(58, 134, 255, 0.4);
+}
+
+/* Marca de navbar */
+.navbar-brand {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #fff ;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ff5b5b;
+}
+
+/* Botón toggler */
+.navbar-toggler {
+  border-color: #ffbe0b;
+}
+
+
+
+/* Links de navegación */
+.nav-link {
+  color: #ffbe0b !important;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #ff5b5b !important;
+  color: white !important;
+  box-shadow: 0 0 8px #ff5b5b;
+}
+
+/* Botón Salir dentro del nav */
+form li button {
+  background-color: #ff006e;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+form li button {
+  background-color: #d90429;
+  box-shadow: 0 0 10px #d90429;
+}
+
+/* Ajustes para dispositivos móviles */
+@media (max-width: 768px) {
+  .navbar-nav {
+    background-color: #3a86ff;
+    border-radius: 0 0 10px 10px;
+    padding: 10px 0;
+  }
+
+  .nav-link {
+    padding: 12px 20px;
+    font-size: 1.2rem;
+  }
+}
+

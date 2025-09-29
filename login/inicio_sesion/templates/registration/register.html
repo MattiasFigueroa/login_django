@@ -1,0 +1,22 @@
+{% extends  "base.html" %}
+
+{% block content %}
+
+{% load crispy_forms_tags %}
+
+
+<br>
+
+<form id="register-form" action="" method="post">
+    {% csrf_token %}
+
+    <div class="card mx-auto" style="width: 30rem;">
+      <div class="card-body">
+        <h3 class="card-title">Registro de Usuarios</h3>
+            <h5>Por favor complete todos los campos</h5>
+        {{ form | crispy }}
+        <button class="btn btn-sm btn-primary float-end" type="submit">Registrarse</button>
+      </div>
+    </div>
+</form>
+{% endblock %}
